@@ -76,6 +76,9 @@ li {
 .b4 {
   display: none;
 }
+.b6 {
+  display: none;
+}
 .c {
   display: flex;
   gap: 200px;
@@ -387,7 +390,7 @@ footer {
   .e5 {
     top: 50px;
     left: 0px;
-    margin-right: 70px;
+    margin-right: 40px;
     width: 350px;
   }
   .f h1 {
@@ -422,5 +425,10 @@ footer {
   }
   .g1 {
     flex-direction: column;
+  }
+  .b6 {
+    margin-top: 50px;
+    display: block;
+    margin-left: 140px;
   }
 }
